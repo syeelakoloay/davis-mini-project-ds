@@ -1,0 +1,7 @@
+[
+  { "id": 1, "name": "Laptop", "category": "Electronics", "price": 15000000 },
+  { "id": 2, "name": "Mouse", "category": "Electronics", "price": 200000 },
+  { "id": 3, "name": "Keyboard", "category": "Electronics", "price": 500000 },
+  { "id": 4, "name": "Buku", "category": "Education", "price": 80000 },
+  { "id": 5, "name": "Tas", "category": "Fashion", "price": 250000 }
+]
